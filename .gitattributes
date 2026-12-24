@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Guardados byte a byte: o Prompt do Windows exige CRLF, e o original fica intacto.
+*.bat -text
+original/* -text
+*.jpg binary
+*.png binary
+*.woff2 binary

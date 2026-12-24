@@ -1,0 +1,6 @@
+node_modules/
+.env
+.execucao/
+database/*.db*
+cloudflared.exe
+veludo-poker-*.zip

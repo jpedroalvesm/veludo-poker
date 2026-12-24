@@ -1,0 +1,3 @@
+O arquivo veludo.db aparece aqui na primeira vez que o servidor abre.
+Ele guarda as salas em andamento, para sobreviverem a um reinício do servidor.
+Pode ser apagado com o jogo fechado: só as salas abertas se perdem.
